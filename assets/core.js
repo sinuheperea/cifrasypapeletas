@@ -6,6 +6,8 @@
 
   const I18N = {
     es: {
+      "current.notice": "29N: resultados temporales y provisionales. Únicamente se confirmarán con la publicación del BOE y el posterior análisis.",
+      "current.open": "Ver hitos y análisis con datos reales",
       "tab.inicio": "Inicio",
       "tab.pruebalo": "Pruébalo",
       "tab.hemeroteca": "Hemeroteca",
@@ -136,6 +138,8 @@
       close: "Cerrar",
     },
     en: {
+      "current.notice": "29N: temporary and provisional results. Confirmation requires publication in the BOE and subsequent analysis.",
+      "current.open": "View milestones and analysis with real data",
       "tab.inicio": "Home",
       "tab.pruebalo": "Try it",
       "tab.hemeroteca": "Archive",
@@ -1852,7 +1856,7 @@
       to = CYP.lang === "es" ? "en" : "es";
     bar.innerHTML = `<div class="wrap bar-in">
       <a class="brand" href="${CYP.home}#inicio" aria-label="CIFRAS Y PAPELETAS">${LOGO}<span class="name">CIFRAS Y<br>PAPELETAS</span></a>
-      <nav class="tabs" aria-label="Secciones">${NAV.map(([id, ic]) => `<a href="${CYP.home}#${id}" data-route="${id}"${id === cur ? ' aria-current="page"' : ""} title="${CYP.t("tab." + id)}"><span class="ic">${ic}</span><span class="lbl">${CYP.t("tab." + id)}</span></a>`).join("")}<button type="button" class="flag themebtn" id="theme-btn" title="${CYP.t("theme")}" aria-label="${CYP.t("theme")}">${CYP.theme === "dark" ? MOON : SUN}</button><button type="button" class="flag" id="lang-btn" title="${CYP.t("lang.cur")}" aria-label="${CYP.t("lang.cur")}">${FLAG[CYP.lang]}</button></nav>
+      <nav class="tabs" aria-label="Secciones">${NAV.map(([id, ic]) => `<a href="${CYP.home}#${id}" data-route="${id}"${id === cur ? ' aria-current="page"' : ""} title="${CYP.t("tab." + id)}"><span class="ic">${ic}</span><span class="lbl">${CYP.t("tab." + id)}</span></a>`).join("")}<a href="${CYP.base}actual/"${cur === "live" ? ' aria-current="page"' : ""} title="29N · ${CYP.lang === "es" ? "Datos provisionales" : "Provisional data"}"><span class="lbl">29N</span></a><button type="button" class="flag themebtn" id="theme-btn" title="${CYP.t("theme")}" aria-label="${CYP.t("theme")}">${CYP.theme === "dark" ? MOON : SUN}</button><button type="button" class="flag" id="lang-btn" title="${CYP.t("lang.cur")}" aria-label="${CYP.t("lang.cur")}">${FLAG[CYP.lang]}</button></nav>
       <div class="ctl">
         <div class="seg" role="group" aria-label="p / s"><button type="button" data-mode="p" aria-pressed="${CYP.mode === "p"}" title="${CYP.t("mode.p")}">p</button><button type="button" data-mode="s" aria-pressed="${CYP.mode === "s"}" title="${CYP.t("mode.s")}">s</button></div>${CYP.q("q.mode")}
         <span class="ctlgap"></span><span class="sigl" aria-hidden="true">σ</span><div class="seg sig" role="group" aria-label="σ">${[1, 2, 3].map((k) => `<button type="button" data-sigma="${k}" aria-pressed="${CYP.sigma === k}" title="${k}σ · ${CYP.fmt(100 * CYP.CI[k], 1)} %">${k}</button>`).join("")}</div>${CYP.q("q.sigma")}
