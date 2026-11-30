@@ -1,0 +1,151 @@
+{
+  "url": "https://www.rtpa.es/elecciones/congreso2026.json",
+  "requested_at_utc": "2026-11-29T22:11:59.154915+00:00",
+  "source": "RTPA; publicación de tercero",
+  "http_status": 200,
+  "final_url": "https://www.rtpa.es/elecciones/congreso2026.json",
+  "response_headers": [
+    [
+      "Date",
+      "Sun, 29 Nov 2026 22:11:59 GMT"
+    ],
+    [
+      "Server",
+      "Apache"
+    ],
+    [
+      "Strict-Transport-Security",
+      "max-age=31536000; includeSubDomains; preload"
+    ],
+    [
+      "X-Content-Type-Options",
+      "nosniff"
+    ],
+    [
+      "Permissions-Policy",
+      "microphone=(),camera=()"
+    ],
+    [
+      "Upgrade",
+      "h2"
+    ],
+    [
+      "Connection",
+      "Upgrade, close"
+    ],
+    [
+      "Last-Modified",
+      "Sun, 29 Nov 2026 22:10:46 GMT"
+    ],
+    [
+      "Accept-Ranges",
+      "bytes"
+    ],
+    [
+      "Content-Length",
+      "124049"
+    ],
+    [
+      "Content-Security-Policy",
+      "block-all-mixed-content"
+    ],
+    [
+      "X-Frame-Options",
+      "SAMEORIGIN"
+    ],
+    [
+      "Referrer-Policy",
+      "no-referrer-when-downgrade"
+    ],
+    [
+      "Content-Type",
+      "application/json"
+    ]
+  ],
+  "completed_at_utc": "2026-11-29T22:11:59.848245+00:00",
+  "sha256": "e482e0b3dd1c4a89f94312979c30d6ae1d2011b257b75f76e92e3f7ccb89cae7",
+  "bytes": 124049,
+  "body_file": "respuesta.json",
+  "origin_archive": "consultas/20261129T221159.154955Z-497219aa",
+  "chamber": "congreso",
+  "target_pct": 95,
+  "observed_pct": 95.02,
+  "overshoot_percentage_points": 0.02,
+  "source_timestamp": "2026-11-29T22:09:00Z",
+  "recorded_at_utc": "2026-11-29T22:11:59.854026+00:00",
+  "previous_observation": {
+    "url": "https://www.rtpa.es/elecciones/congreso2026.json",
+    "requested_at_utc": "2026-11-29T22:09:57.979574+00:00",
+    "source": "RTPA; publicación de tercero",
+    "http_status": 200,
+    "final_url": "https://www.rtpa.es/elecciones/congreso2026.json",
+    "response_headers": [
+      [
+        "Date",
+        "Sun, 29 Nov 2026 22:09:58 GMT"
+      ],
+      [
+        "Server",
+        "Apache"
+      ],
+      [
+        "Strict-Transport-Security",
+        "max-age=31536000; includeSubDomains; preload"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "Permissions-Policy",
+        "microphone=(),camera=()"
+      ],
+      [
+        "Upgrade",
+        "h2"
+      ],
+      [
+        "Connection",
+        "Upgrade, close"
+      ],
+      [
+        "Last-Modified",
+        "Sun, 29 Nov 2026 22:08:46 GMT"
+      ],
+      [
+        "Accept-Ranges",
+        "bytes"
+      ],
+      [
+        "Content-Length",
+        "124043"
+      ],
+      [
+        "Content-Security-Policy",
+        "block-all-mixed-content"
+      ],
+      [
+        "X-Frame-Options",
+        "SAMEORIGIN"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer-when-downgrade"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ]
+    ],
+    "completed_at_utc": "2026-11-29T22:09:58.522239+00:00",
+    "sha256": "6d7b2fa64d3daa65f1b721fe3221ebb1a7c6a3e116d17dbe1267bfe544ae44de",
+    "bytes": 124043,
+    "body_file": "ultimo/congreso.json",
+    "origin_archive": "consultas/20261129T220957.979618Z-9faa5ec8",
+    "observed_pct": 94.51,
+    "source_timestamp": "2026-11-29T22:06:00Z"
+  },
+  "previous_body_file": "anterior.json",
+  "bracketed_crossing": true,
+  "rule": "Primer corte válido observado >= umbral; no es un corte exacto ni interpolado."
+}

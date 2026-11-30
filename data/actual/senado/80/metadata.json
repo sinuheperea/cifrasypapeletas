@@ -1,0 +1,151 @@
+{
+  "url": "https://www.rtpa.es/elecciones/senado2026.json",
+  "requested_at_utc": "2026-11-29T23:23:06.308210+00:00",
+  "source": "RTPA; publicación de tercero",
+  "http_status": 200,
+  "final_url": "https://www.rtpa.es/elecciones/senado2026.json",
+  "response_headers": [
+    [
+      "Date",
+      "Sun, 29 Nov 2026 23:23:06 GMT"
+    ],
+    [
+      "Server",
+      "Apache"
+    ],
+    [
+      "Strict-Transport-Security",
+      "max-age=31536000; includeSubDomains; preload"
+    ],
+    [
+      "X-Content-Type-Options",
+      "nosniff"
+    ],
+    [
+      "Permissions-Policy",
+      "microphone=(),camera=()"
+    ],
+    [
+      "Upgrade",
+      "h2"
+    ],
+    [
+      "Connection",
+      "Upgrade, close"
+    ],
+    [
+      "Last-Modified",
+      "Sun, 29 Nov 2026 23:22:46 GMT"
+    ],
+    [
+      "Accept-Ranges",
+      "bytes"
+    ],
+    [
+      "Content-Length",
+      "67511"
+    ],
+    [
+      "Content-Security-Policy",
+      "block-all-mixed-content"
+    ],
+    [
+      "X-Frame-Options",
+      "SAMEORIGIN"
+    ],
+    [
+      "Referrer-Policy",
+      "no-referrer-when-downgrade"
+    ],
+    [
+      "Content-Type",
+      "application/json"
+    ]
+  ],
+  "completed_at_utc": "2026-11-29T23:23:06.783756+00:00",
+  "sha256": "16ef0aa44e5e91213f504501f3c84e2c6727ae80a3cc5e5aef526113abd88c3f",
+  "bytes": 67511,
+  "body_file": "respuesta.json",
+  "origin_archive": "consultas/20261129T232306.308254Z-b368fae8",
+  "chamber": "senado",
+  "target_pct": 80,
+  "observed_pct": 81.27,
+  "overshoot_percentage_points": 1.27,
+  "source_timestamp": "2026-11-29T23:19:00Z",
+  "recorded_at_utc": "2026-11-29T23:23:06.787013+00:00",
+  "previous_observation": {
+    "url": "https://www.rtpa.es/elecciones/senado2026.json",
+    "requested_at_utc": "2026-11-29T23:21:05.651719+00:00",
+    "source": "RTPA; publicación de tercero",
+    "http_status": 200,
+    "final_url": "https://www.rtpa.es/elecciones/senado2026.json",
+    "response_headers": [
+      [
+        "Date",
+        "Sun, 29 Nov 2026 23:21:05 GMT"
+      ],
+      [
+        "Server",
+        "Apache"
+      ],
+      [
+        "Strict-Transport-Security",
+        "max-age=31536000; includeSubDomains; preload"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "Permissions-Policy",
+        "microphone=(),camera=()"
+      ],
+      [
+        "Upgrade",
+        "h2"
+      ],
+      [
+        "Connection",
+        "Upgrade, close"
+      ],
+      [
+        "Last-Modified",
+        "Sun, 29 Nov 2026 23:19:46 GMT"
+      ],
+      [
+        "Accept-Ranges",
+        "bytes"
+      ],
+      [
+        "Content-Length",
+        "67509"
+      ],
+      [
+        "Content-Security-Policy",
+        "block-all-mixed-content"
+      ],
+      [
+        "X-Frame-Options",
+        "SAMEORIGIN"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer-when-downgrade"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ]
+    ],
+    "completed_at_utc": "2026-11-29T23:21:06.127277+00:00",
+    "sha256": "b5e01776a37387203b4ea70bfc05f678ce597b8d1f8d084d183ddcdc0fcf0b54",
+    "bytes": 67509,
+    "body_file": "ultimo/senado.json",
+    "origin_archive": "consultas/20261129T232105.651762Z-291aab95",
+    "observed_pct": 79.89,
+    "source_timestamp": "2026-11-29T23:16:00Z"
+  },
+  "previous_body_file": "anterior.json",
+  "bracketed_crossing": true,
+  "rule": "Primer corte válido observado >= umbral; no es un corte exacto ni interpolado."
+}

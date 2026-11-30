@@ -1,0 +1,93 @@
+{
+  "source": "RTPA (tercero, no fichero original de Interior)",
+  "requested_at_utc": "2026-11-30T04:24:42.420826+00:00",
+  "url": "https://www.rtpa.es/elecciones/congreso2026.json",
+  "method": "GET",
+  "http_status": 200,
+  "final_url": "https://www.rtpa.es/elecciones/congreso2026.json",
+  "headers": {
+    "Date": "Mon, 30 Nov 2026 04:24:42 GMT",
+    "Server": "Apache",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+    "X-Content-Type-Options": "nosniff",
+    "Permissions-Policy": "microphone=(),camera=()",
+    "Upgrade": "h2",
+    "Connection": "Upgrade, close",
+    "Last-Modified": "Mon, 30 Nov 2026 04:24:14 GMT",
+    "Accept-Ranges": "bytes",
+    "Content-Length": "123955",
+    "Content-Security-Policy": "block-all-mixed-content",
+    "X-Frame-Options": "SAMEORIGIN",
+    "Referrer-Policy": "no-referrer-when-downgrade",
+    "Content-Type": "application/json"
+  },
+  "response_headers": [
+    [
+      "Date",
+      "Mon, 30 Nov 2026 04:24:42 GMT"
+    ],
+    [
+      "Server",
+      "Apache"
+    ],
+    [
+      "Strict-Transport-Security",
+      "max-age=31536000; includeSubDomains; preload"
+    ],
+    [
+      "X-Content-Type-Options",
+      "nosniff"
+    ],
+    [
+      "Permissions-Policy",
+      "microphone=(),camera=()"
+    ],
+    [
+      "Upgrade",
+      "h2"
+    ],
+    [
+      "Connection",
+      "Upgrade, close"
+    ],
+    [
+      "Last-Modified",
+      "Mon, 30 Nov 2026 04:24:14 GMT"
+    ],
+    [
+      "Accept-Ranges",
+      "bytes"
+    ],
+    [
+      "Content-Length",
+      "123955"
+    ],
+    [
+      "Content-Security-Policy",
+      "block-all-mixed-content"
+    ],
+    [
+      "X-Frame-Options",
+      "SAMEORIGIN"
+    ],
+    [
+      "Referrer-Policy",
+      "no-referrer-when-downgrade"
+    ],
+    [
+      "Content-Type",
+      "application/json"
+    ]
+  ],
+  "body_file": "congreso.json",
+  "bytes": 123955,
+  "sha256": "8eb88b13fb9cb5cf1c0c76d5be2d9e965baa50bcb78b48aef42c453f45e982e9",
+  "valid_json": true,
+  "source_timestamp": "2026-11-30T02:12:00Z",
+  "territories": 52,
+  "contains_results": true,
+  "completed_at_utc": "2026-11-30T04:24:43.093957+00:00",
+  "folder": "capturas/20261130T042442.410563Z-eea36c2c",
+  "observed_pct": 99.99,
+  "rule": "Última captura disponible al preparar la entrega; no implica escrutinio al 100 %."
+}

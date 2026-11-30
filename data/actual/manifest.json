@@ -1,0 +1,687 @@
+{
+  "id": "2026-11-29",
+  "simulated": false,
+  "source": "RTPA",
+  "targets": [
+    50,
+    60,
+    70,
+    80,
+    90,
+    95,
+    100
+  ],
+  "families": [
+    {
+      "id": "PP",
+      "colour": "#1f6fd1"
+    },
+    {
+      "id": "PSOE",
+      "colour": "#d12e2e"
+    },
+    {
+      "id": "VOX",
+      "colour": "#2f9e44"
+    },
+    {
+      "id": "FA",
+      "label": "Frente Amplio",
+      "colour": "#ef7d21"
+    }
+  ],
+  "updates": [
+    {
+      "camara": "congreso",
+      "objetivo": 50,
+      "hora": "21:54:00",
+      "fecha_dato": "2026-11-29T20:54:00Z",
+      "fecha_captura": "2026-11-29T20:57:16.741435+00:00",
+      "escrutado": 0.5323,
+      "territorios": 52,
+      "sha256": "468764a50332a275e2ec75653a18ca78d10059db9071045831cae53bb39756df",
+      "url": "https://www.rtpa.es/elecciones/congreso2026.json",
+      "original": "data/actual/congreso/50/original.json",
+      "metadata": "data/actual/congreso/50/metadata.json"
+    },
+    {
+      "camara": "congreso",
+      "objetivo": 60,
+      "hora": "22:03:00",
+      "fecha_dato": "2026-11-29T21:03:00Z",
+      "fecha_captura": "2026-11-29T21:05:21.670186+00:00",
+      "escrutado": 0.624,
+      "territorios": 52,
+      "sha256": "538903c8079e9583bd9b45f18d862d4b0f2b887a05c85dfd79222e4f2ae67bd6",
+      "url": "https://www.rtpa.es/elecciones/congreso2026.json",
+      "original": "data/actual/congreso/60/original.json",
+      "metadata": "data/actual/congreso/60/metadata.json"
+    },
+    {
+      "camara": "congreso",
+      "objetivo": 70,
+      "hora": "22:12:00",
+      "fecha_dato": "2026-11-29T21:12:00Z",
+      "fecha_captura": "2026-11-29T21:15:27.411497+00:00",
+      "escrutado": 0.7041,
+      "territorios": 52,
+      "sha256": "56ce88a8808445028734b133ad9e0f93446ef631d3ae99f1f40fb00b47a3406c",
+      "url": "https://www.rtpa.es/elecciones/congreso2026.json",
+      "original": "data/actual/congreso/70/original.json",
+      "metadata": "data/actual/congreso/70/metadata.json"
+    },
+    {
+      "camara": "congreso",
+      "objetivo": 80,
+      "hora": "22:27:00",
+      "fecha_dato": "2026-11-29T21:27:00Z",
+      "fecha_captura": "2026-11-29T21:31:37.265337+00:00",
+      "escrutado": 0.8078,
+      "territorios": 52,
+      "sha256": "abebdf0e19adf35fd20874d69d8d93fdb51ac869ec2e8b0d7cc094a2a1ca0e81",
+      "url": "https://www.rtpa.es/elecciones/congreso2026.json",
+      "original": "data/actual/congreso/80/original.json",
+      "metadata": "data/actual/congreso/80/metadata.json"
+    },
+    {
+      "camara": "congreso",
+      "objetivo": 90,
+      "hora": "22:51:00",
+      "fecha_dato": "2026-11-29T21:51:00Z",
+      "fecha_captura": "2026-11-29T21:53:50.534189+00:00",
+      "escrutado": 0.9086,
+      "territorios": 52,
+      "sha256": "b457ef2328f01dca1dd3957f2f87f574d504eeea076ad835ff8ee88be49a72f0",
+      "url": "https://www.rtpa.es/elecciones/congreso2026.json",
+      "original": "data/actual/congreso/90/original.json",
+      "metadata": "data/actual/congreso/90/metadata.json"
+    },
+    {
+      "camara": "congreso",
+      "objetivo": 95,
+      "hora": "23:09:00",
+      "fecha_dato": "2026-11-29T22:09:00Z",
+      "fecha_captura": "2026-11-29T22:11:59.848245+00:00",
+      "escrutado": 0.9501999999999999,
+      "territorios": 52,
+      "sha256": "e482e0b3dd1c4a89f94312979c30d6ae1d2011b257b75f76e92e3f7ccb89cae7",
+      "url": "https://www.rtpa.es/elecciones/congreso2026.json",
+      "original": "data/actual/congreso/95/original.json",
+      "metadata": "data/actual/congreso/95/metadata.json"
+    },
+    {
+      "camara": "congreso",
+      "objetivo": 100,
+      "hora": "03:12:00",
+      "fecha_dato": "2026-11-30T02:12:00Z",
+      "fecha_captura": "2026-11-30T04:24:43.093957+00:00",
+      "escrutado": 0.9998999999999999,
+      "territorios": 52,
+      "sha256": "8eb88b13fb9cb5cf1c0c76d5be2d9e965baa50bcb78b48aef42c453f45e982e9",
+      "url": "https://www.rtpa.es/elecciones/congreso2026.json",
+      "original": "data/actual/congreso/100/original.json",
+      "metadata": "data/actual/congreso/100/metadata.json"
+    },
+    {
+      "camara": "senado",
+      "objetivo": 50,
+      "hora": "23:31:00",
+      "fecha_dato": "2026-11-29T22:31:00Z",
+      "fecha_captura": "2026-11-29T22:34:50.046277+00:00",
+      "escrutado": 0.5153,
+      "territorios": 60,
+      "sha256": "c5a7c6ce06189ba1eb81b19723fb85955a05edfbc550b4535406c785d7b2f97b",
+      "url": "https://www.rtpa.es/elecciones/senado2026.json",
+      "original": "data/actual/senado/50/original.json",
+      "metadata": "data/actual/senado/50/metadata.json"
+    },
+    {
+      "camara": "senado",
+      "objetivo": 60,
+      "hora": "23:43:00",
+      "fecha_dato": "2026-11-29T22:43:00Z",
+      "fecha_captura": "2026-11-29T22:46:54.005145+00:00",
+      "escrutado": 0.6008,
+      "territorios": 60,
+      "sha256": "e7db2dbb4e68b0b47c289883d507aab204d353d33de62f1c99a73b18ef25cbad",
+      "url": "https://www.rtpa.es/elecciones/senado2026.json",
+      "original": "data/actual/senado/60/original.json",
+      "metadata": "data/actual/senado/60/metadata.json"
+    },
+    {
+      "camara": "senado",
+      "objetivo": 70,
+      "hora": "00:01:00",
+      "fecha_dato": "2026-11-29T23:01:00Z",
+      "fecha_captura": "2026-11-29T23:05:00.520996+00:00",
+      "escrutado": 0.7181000000000001,
+      "territorios": 60,
+      "sha256": "50d6119504c6b280e55177b8922719144d8ce09ab7c47c44575e14cd1c4f977b",
+      "url": "https://www.rtpa.es/elecciones/senado2026.json",
+      "original": "data/actual/senado/70/original.json",
+      "metadata": "data/actual/senado/70/metadata.json"
+    },
+    {
+      "camara": "senado",
+      "objetivo": 80,
+      "hora": "00:19:00",
+      "fecha_dato": "2026-11-29T23:19:00Z",
+      "fecha_captura": "2026-11-29T23:23:06.783756+00:00",
+      "escrutado": 0.8127,
+      "territorios": 60,
+      "sha256": "16ef0aa44e5e91213f504501f3c84e2c6727ae80a3cc5e5aef526113abd88c3f",
+      "url": "https://www.rtpa.es/elecciones/senado2026.json",
+      "original": "data/actual/senado/80/original.json",
+      "metadata": "data/actual/senado/80/metadata.json"
+    },
+    {
+      "camara": "senado",
+      "objetivo": 90,
+      "hora": "00:46:00",
+      "fecha_dato": "2026-11-29T23:46:00Z",
+      "fecha_captura": "2026-11-29T23:49:16.081319+00:00",
+      "escrutado": 0.9078,
+      "territorios": 60,
+      "sha256": "fefbcc9d7c2ac9b0825104752664a15bf86e467b3de02510d8f3af139fc5f9e1",
+      "url": "https://www.rtpa.es/elecciones/senado2026.json",
+      "original": "data/actual/senado/90/original.json",
+      "metadata": "data/actual/senado/90/metadata.json"
+    },
+    {
+      "camara": "senado",
+      "objetivo": 95,
+      "hora": "01:13:00",
+      "fecha_dato": "2026-11-30T00:13:00Z",
+      "fecha_captura": "2026-11-30T00:15:25.101280+00:00",
+      "escrutado": 0.9570000000000001,
+      "territorios": 60,
+      "sha256": "bf2140b25ea173aa9b58113b299859a3d12ee177851960661d41d73c45d20739",
+      "url": "https://www.rtpa.es/elecciones/senado2026.json",
+      "original": "data/actual/senado/95/original.json",
+      "metadata": "data/actual/senado/95/metadata.json"
+    },
+    {
+      "camara": "senado",
+      "objetivo": 100,
+      "hora": "05:20:00",
+      "fecha_dato": "2026-11-30T04:20:00Z",
+      "fecha_captura": "2026-11-30T04:24:43.637983+00:00",
+      "escrutado": 0.9936,
+      "territorios": 60,
+      "sha256": "0e1ebebb92e7ff9dc69bca2c7d83ef6e4f183639128feb30c1c295a169330869",
+      "url": "https://www.rtpa.es/elecciones/senado2026.json",
+      "original": "data/actual/senado/100/original.json",
+      "metadata": "data/actual/senado/100/metadata.json"
+    }
+  ],
+  "mapping": [
+    {
+      "camara": "congreso",
+      "siglas": "3EA",
+      "candidatura": "TERCERA EDAD EN ACCIÓN",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "AAnd",
+      "candidatura": "ADELANTE ANDALUCÍA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "AM",
+      "candidatura": "ALTERNATIVA MALAGUEÑA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "AV",
+      "candidatura": "AGENDA VALENCIANA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "Alantre",
+      "candidatura": "PROYECTO ALANTRE",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "Alhora",
+      "candidatura": "ALHORA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "Auto",
+      "candidatura": "PARTIDO AUTÓNOMOS",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "BNG",
+      "candidatura": "BLOQUE NACIONALISTA GALEGO",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "CC-1Can",
+      "candidatura": "COALICIÓN CANARIA-MUNICIPALISTAS PRIMERO CANARIAS",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "CC-1Can",
+      "candidatura": "MUNICIPALISTAS PRIMERO CANARIAS-COALICIÓN CANARIA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "Conv",
+      "candidatura": "CONVERGENTS",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "D21",
+      "candidatura": "DEMOCRACIA PARA EL SIGLO 21",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "DRG",
+      "candidatura": "PARTIDO DRAGO CANARIAS",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "EB",
+      "candidatura": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "EB",
+      "candidatura": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACIOS",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "EB",
+      "candidatura": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "EHB",
+      "candidatura": "EUSKAL HERRIA BILDU",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "ERC",
+      "candidatura": "ESQUERRA REPUBLICANA DE CATALUNYA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "Eguzk",
+      "candidatura": "EGUZKILORE",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "FA",
+      "candidatura": "FRENTE AMPLIO",
+      "familia": "FA"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "FE-Jons",
+      "candidatura": "FALANGE ESPAÑOLA DE LAS J.O.N.S.",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "FE-Jons",
+      "candidatura": "FALANGE ESPAÑOLA DE LAS JONS",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "FIA",
+      "candidatura": "FEDERACION DE LOS INDEPENDIENTES DE ARAGON",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "FO",
+      "candidatura": "FRENTE OBRERO",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "GBai",
+      "candidatura": "GEROA BAI",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "IE",
+      "candidatura": "IUSTITIA EUROPA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "Junts",
+      "candidatura": "JUNTS PER CATALUNYA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "LC",
+      "candidatura": "LIBERACIÓN CANARIA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "NEx",
+      "candidatura": "NUEVO EXTREMEÑISMO - ADELANTE EXTREMADURA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PCPC",
+      "candidatura": "PARTIDO COMUNISTA DEL PUEBLO CANARIO",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PCTE",
+      "candidatura": "EUSKADIKO LANGILEEN ALDERDI KOMUNISTA/PARTIDO COMUNISTA DE LOS TRABAJADORES DE EUSKADI",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PCTE",
+      "candidatura": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PCTE",
+      "candidatura": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE EUSKADI/EUSKADIKO LANGILEEN ALDERDI KOMUNISTA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PCTE",
+      "candidatura": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PCTE",
+      "candidatura": "PARTIT COMUNISTA DELS TREBALLADORS DE CATALUNYA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PFAC",
+      "candidatura": "FEMINISTAS AL CONGRESO",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PH",
+      "candidatura": "PARTIDO HUMANISTA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PNCyL",
+      "candidatura": "PARTIDO NACIONALISTA DE CASTILLA Y LEÓN - UNION REFORMISTA CIUDADANA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PNV",
+      "candidatura": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PP",
+      "candidatura": "PARTIDO POPULAR",
+      "familia": "PP"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PSOE",
+      "candidatura": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+      "familia": "PSOE"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PSOE",
+      "candidatura": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)",
+      "familia": "PSOE"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PSOE",
+      "candidatura": "PARTIDO SOCIALISTA DE HUELVA",
+      "familia": "PSOE"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PSOE",
+      "candidatura": "PARTIDO SOCIALISTA DE LAS ISLAS BALEARES",
+      "familia": "PSOE"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PSOE",
+      "candidatura": "PARTIDO SOCIALISTA DE NAVARRA-PSOE",
+      "familia": "PSOE"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PSOE",
+      "candidatura": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "familia": "PSOE"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PSOE",
+      "candidatura": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)",
+      "familia": "PSOE"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PUMJ",
+      "candidatura": "POR UN MUNDO MAIS XUSTO",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PUMJ",
+      "candidatura": "POR UN MUNDO MAS JUSTO",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "PUMJ",
+      "candidatura": "POR UN MUNDO MÁS JUSTO",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "Pacma",
+      "candidatura": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "Pacma",
+      "candidatura": "PARTIT ANIMALISTA AMB EL MEDI AMBIENT",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "Pdsje",
+      "candidatura": "PARTIDO DEMÓCRATA SOCIAL JUBILADOS EUROPEOS",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "Pod",
+      "candidatura": "PODEMOS",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "Prepal",
+      "candidatura": "PARTIDO REGIONALISTA DEL PAIS LEONES",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "Puede",
+      "candidatura": "PARTIDO UNIONISTA ESTADO DE ESPAÑA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "RRB",
+      "candidatura": "RENACER RENAIXER",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "SAF",
+      "candidatura": "SE ACABO LA FIESTA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "SAF",
+      "candidatura": "SE ACABÓ LA FIESTA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "SY",
+      "candidatura": "SORIA ¡YA!",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "TE",
+      "candidatura": "TERUEL EXISTE",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "VLC",
+      "candidatura": "VALENCIA UNIDA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "congreso",
+      "siglas": "Vox",
+      "candidatura": "VOX",
+      "familia": "VOX"
+    },
+    {
+      "camara": "senado",
+      "siglas": "AHI",
+      "candidatura": "AGRUPACION HERREÑA INDEPENDIENTE",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "senado",
+      "siglas": "ASG",
+      "candidatura": "AGRUPACION SOCIALISTA GOMERA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "senado",
+      "siglas": "ERC-EHB",
+      "candidatura": "ESQUERRA REPUBLICANA DE CATALUNYA-EUSKAL HERRIA BILDU",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "senado",
+      "siglas": "ERC-EHB",
+      "candidatura": "EUSKAL HERRIA BILDU-ESQUERRA REPUBLICANA DE CATALUNYA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "senado",
+      "siglas": "PP",
+      "candidatura": "PARTIDO POPULAR",
+      "familia": "PP"
+    },
+    {
+      "camara": "senado",
+      "siglas": "PP",
+      "candidatura": "UNIÓN DEL PUEBLO NAVARRO EN COALICIÓN CON EL PARTIDO POPULAR",
+      "familia": "PP"
+    },
+    {
+      "camara": "senado",
+      "siglas": "PSOE",
+      "candidatura": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "familia": "PSOE"
+    },
+    {
+      "camara": "senado",
+      "siglas": "PSOE",
+      "candidatura": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)",
+      "familia": "PSOE"
+    },
+    {
+      "camara": "senado",
+      "siglas": "SDP",
+      "candidatura": "ACORD DE PROGRÉS PER MALLORCA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "senado",
+      "siglas": "SDP",
+      "candidatura": "COALICIÓN ELECTORAL SENADO DE PROGRESO SDP",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "senado",
+      "siglas": "SDP",
+      "candidatura": "FORMENTERA AL SENAT",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "senado",
+      "siglas": "SDP",
+      "candidatura": "SENADO DE PROGRESO",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "senado",
+      "siglas": "SDP",
+      "candidatura": "SENADO DE PROGRESO / AURRERA DOAN SENATUA",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "senado",
+      "siglas": "SDP",
+      "candidatura": "SENADO DE PROGRESO DE ARAGÓN",
+      "familia": "OTROS"
+    },
+    {
+      "camara": "senado",
+      "siglas": "SDP",
+      "candidatura": "SENADO DE PROGRESO/AURRERA DOAN SENATUA",
+      "familia": "OTROS"
+    }
+  ]
+}

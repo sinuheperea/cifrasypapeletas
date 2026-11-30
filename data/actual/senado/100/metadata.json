@@ -1,0 +1,93 @@
+{
+  "source": "RTPA (tercero, no fichero original de Interior)",
+  "requested_at_utc": "2026-11-30T04:24:43.095419+00:00",
+  "url": "https://www.rtpa.es/elecciones/senado2026.json",
+  "method": "GET",
+  "http_status": 200,
+  "final_url": "https://www.rtpa.es/elecciones/senado2026.json",
+  "headers": {
+    "Date": "Mon, 30 Nov 2026 04:24:43 GMT",
+    "Server": "Apache",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+    "X-Content-Type-Options": "nosniff",
+    "Permissions-Policy": "microphone=(),camera=()",
+    "Upgrade": "h2",
+    "Connection": "Upgrade, close",
+    "Last-Modified": "Mon, 30 Nov 2026 04:23:16 GMT",
+    "Accept-Ranges": "bytes",
+    "Content-Length": "67539",
+    "Content-Security-Policy": "block-all-mixed-content",
+    "X-Frame-Options": "SAMEORIGIN",
+    "Referrer-Policy": "no-referrer-when-downgrade",
+    "Content-Type": "application/json"
+  },
+  "response_headers": [
+    [
+      "Date",
+      "Mon, 30 Nov 2026 04:24:43 GMT"
+    ],
+    [
+      "Server",
+      "Apache"
+    ],
+    [
+      "Strict-Transport-Security",
+      "max-age=31536000; includeSubDomains; preload"
+    ],
+    [
+      "X-Content-Type-Options",
+      "nosniff"
+    ],
+    [
+      "Permissions-Policy",
+      "microphone=(),camera=()"
+    ],
+    [
+      "Upgrade",
+      "h2"
+    ],
+    [
+      "Connection",
+      "Upgrade, close"
+    ],
+    [
+      "Last-Modified",
+      "Mon, 30 Nov 2026 04:23:16 GMT"
+    ],
+    [
+      "Accept-Ranges",
+      "bytes"
+    ],
+    [
+      "Content-Length",
+      "67539"
+    ],
+    [
+      "Content-Security-Policy",
+      "block-all-mixed-content"
+    ],
+    [
+      "X-Frame-Options",
+      "SAMEORIGIN"
+    ],
+    [
+      "Referrer-Policy",
+      "no-referrer-when-downgrade"
+    ],
+    [
+      "Content-Type",
+      "application/json"
+    ]
+  ],
+  "body_file": "senado.json",
+  "bytes": 67539,
+  "sha256": "0e1ebebb92e7ff9dc69bca2c7d83ef6e4f183639128feb30c1c295a169330869",
+  "valid_json": true,
+  "source_timestamp": "2026-11-30T04:20:00Z",
+  "territories": 60,
+  "contains_results": true,
+  "completed_at_utc": "2026-11-30T04:24:43.637983+00:00",
+  "folder": "capturas/20261130T042443.095184Z-028c1b30",
+  "observed_pct": 99.36,
+  "rule": "Última captura disponible al preparar la entrega; no implica escrutinio al 100 %."
+}
